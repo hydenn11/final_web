@@ -1,6 +1,6 @@
 # AYOKERJA! - Full-Stack Web App
 
-Repositori pengerjaan Tugas 14 Pemrograman Web untuk deployment aplikasi portal lowongan kerja **AYOKERJA!** beserta fitur ekstraksi draf lowongan berbasis AI (Groq API).
+Repositori proyek akhir (Tugas Besar II / UAS) Pemrograman Web aplikasi portal lowongan kerja **AYOKERJA!** beserta fitur ekstraksi draf lowongan berbasis AI (Groq API).
 
 ## Link Aplikasi Publik
 
@@ -8,7 +8,6 @@ Repositori pengerjaan Tugas 14 Pemrograman Web untuk deployment aplikasi portal 
 - **Backend REST API (Vercel Serverless):** https://ayokerja-api.vercel.app
 - **Swagger OpenAPI Docs:** https://ayokerja-api.vercel.app/docs
 - **Healthcheck Endpoint:** https://ayokerja-api.vercel.app/health
-- **Laporan Deployment:** [docs/laporan_tugas14.md](docs/laporan_tugas14.md)
 
 ## Struktur Folder
 
