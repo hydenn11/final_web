@@ -11,7 +11,7 @@
   },
   "scripts": {
     "build": "prisma generate && nest build",
-    "build:vercel": "prisma generate && node scripts/deploy-db.mjs && nest build",
+    "build:vercel": "prisma generate && prisma migrate deploy && nest build",
     "deploy": "nest deploy",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
     "start": "nest start",
